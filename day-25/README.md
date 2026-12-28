@@ -288,3 +288,9 @@ The goal is not merely to save bytes. The goal is to define a format that the pr
 6. Implement and test the binary inventory project.
 
 **Completion policy:** Publishing this lesson does not mark Day 25 as practically complete. Practical implementation and assessment remain pending until the required work is demonstrated.
+
+---
+
+## Lesson navigation
+
+[← Day 24](../day-24/README.md) · [Day 26 →](../day-26/README.md)
