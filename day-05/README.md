@@ -361,3 +361,9 @@ day-05/
 └── project/
     └── README.md
 ```
+
+---
+
+## Lesson navigation
+
+[← Day 4](../day-04/README.md) · [Day 6 →](../day-06/README.md)
