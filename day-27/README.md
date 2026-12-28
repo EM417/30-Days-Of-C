@@ -208,3 +208,9 @@ The Inventory Management System can use date/time fields to record when records 
 - The Inventory Statistics Engine reference implementation.
 - Completed independent exercises.
 - A short note explaining the results of at least three test datasets.
+
+---
+
+## Lesson navigation
+
+[← Day 26](../day-26/README.md) · [Day 28 →](../day-28/README.md)
