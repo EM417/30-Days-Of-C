@@ -409,3 +409,9 @@ The deliverable is a Makefile that builds the modular inventory application. Thi
 ## Completion policy
 
 Publishing this lesson does not mark Day 22 as completed. Practical work, exercises, and assessment remain pending until demonstrated.
+
+---
+
+## Lesson navigation
+
+[← Day 21](../day-21/README.md) · [Day 23 →](../day-23/README.md)
