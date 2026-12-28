@@ -548,3 +548,9 @@ We will not rush into variables or data types just because we could fit them int
 Day 1 establishes the foundation properly.
 
 **The goal is understanding, not merely finishing a checklist.**
+
+---
+
+## Lesson navigation
+
+[Programme roadmap](../curriculum/30-day-roadmap.md) · [Day 2 →](../day-02/README.md)
