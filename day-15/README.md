@@ -676,3 +676,9 @@ Linked lists will be particularly important because their nodes are dynamically 
 ## Completion rule
 
 Publishing this lesson does not mean Day 15 is complete. Completion requires the learner to implement the practical application, attempt the independent exercises, and demonstrate the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 14](../day-14/README.md) · [Day 16 →](../day-16/README.md)
