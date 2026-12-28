@@ -935,3 +935,9 @@ Publishing this lesson does not mean Day 13 is complete. Completion requires the
 ## Lesson navigation
 
 [← Day 12](../day-12/README.md) · [Day 14 →](../day-14/README.md)
+
+---
+
+## Lesson navigation
+
+[← Day 12](../day-12/README.md) · [Day 14 →](../day-14/README.md)
