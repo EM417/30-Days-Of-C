@@ -404,3 +404,9 @@ This is a foundational step toward dynamic data structures and memory management
 - [ ] Complete the inventory pointer operations lab.
 
 **Completion rule:** publishing this lesson is not completion. Day 11 is complete only after the learner implements the lab, attempts the exercises, and demonstrates the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 10](../day-10/README.md) · [Day 12 →](../day-12/README.md)
