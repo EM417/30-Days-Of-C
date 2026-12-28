@@ -7,14 +7,14 @@ int is_valid_quantity(int quantity);
 
 void display_stock_status(int quantity);
 
-void display_inventory_summary(int product_count, int total_quantity);
+void display_inventory_summary(int product_count, long long total_quantity);
 
 
 int main(void)
 {
     int product_count;
     int quantity;
-    int total_quantity = 0;
+    long long total_quantity = 0;
 
     printf("=== INVENTORY MANAGEMENT SYSTEM ===\n");
 
@@ -98,11 +98,11 @@ void display_stock_status(int quantity)
 
 
 /* Displays the final inventory summary */
-void display_inventory_summary(int product_count, int total_quantity)
+void display_inventory_summary(int product_count, long long total_quantity)
 {
     printf("\n=== INVENTORY SUMMARY ===\n");
 
     printf("Products registered: %d\n", product_count);
 
-    printf("Total units in inventory: %d\n", total_quantity);
+    printf("Total units in inventory: %lld\n", total_quantity);
 }
