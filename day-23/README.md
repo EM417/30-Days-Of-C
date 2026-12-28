@@ -439,3 +439,9 @@ Use sanitizer flags only when supported by the installed toolchain. Separate dev
 ## Completion policy
 
 Publishing this lesson does not mark Day 23 as completed. Practical work, exercises, and assessment remain pending.
+
+---
+
+## Lesson navigation
+
+[← Day 22](../day-22/README.md) · [Day 24 →](../day-24/README.md)
