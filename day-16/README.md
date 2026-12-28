@@ -550,3 +550,9 @@ Linked lists are especially interesting because their nodes connect through poin
 ## Completion rule
 
 Publishing this lesson does not mean Day 16 is complete. Completion requires the learner to implement the practical application, attempt the independent exercises, and demonstrate the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 15](../day-15/README.md) · [Day 17 →](../day-17/README.md)
