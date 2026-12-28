@@ -213,3 +213,9 @@ You should be able to:
 7. Start the Day 24 project specification and review your module contracts.
 
 **Important:** Publishing this lesson does not mark Day 24 as practically complete. Practical work and assessment remain pending until you demonstrate the required competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 23](../day-23/README.md) · [Day 25 →](../day-25/README.md)
