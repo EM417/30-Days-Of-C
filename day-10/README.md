@@ -542,3 +542,9 @@ You should be able to explain and demonstrate:
 - [ ] A working structured inventory program compiled with warning flags.
 
 **Completion rule:** publishing this lesson is not completion. We will mark Day 10 complete only after you implement the lab, attempt the exercises, and demonstrate the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 9](../day-09/README.md) · [Day 11 →](../day-11/README.md)
