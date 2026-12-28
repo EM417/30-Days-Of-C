@@ -435,3 +435,9 @@ Before Day 4 can be marked complete, demonstrate that you can:
 - [ ] Complete the independent exercises.
 
 **Completion rule:** Publishing this lesson does not complete Day 4. Practical work, exercise review, and demonstrated understanding are still required.
+
+---
+
+## Lesson navigation
+
+[← Day 3](../day-03/README.md) · [Day 5 →](../day-05/README.md)
