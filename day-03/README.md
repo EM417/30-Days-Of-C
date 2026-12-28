@@ -613,3 +613,9 @@ Before considering Day 3 complete, you should be able to:
 - [ ] Solve and explain the independent exercises.
 
 **Completion rule:** Publishing this lesson does not complete Day 3. Practical work, exercise review, and demonstrated understanding are still required.
+
+---
+
+## Lesson navigation
+
+[← Day 2](../day-02/README.md) · [Day 4 →](../day-04/README.md)
