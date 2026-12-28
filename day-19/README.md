@@ -246,3 +246,9 @@ You should be able to:
 - [ ] Build and run the product module example with warnings enabled.
 
 **Day 19 is complete only after the practical implementation and assessment have been reviewed. Publishing this lesson does not mark those activities complete.**
+
+---
+
+## Lesson navigation
+
+[← Day 18](../day-18/README.md) · [Day 20 →](../day-20/README.md)
