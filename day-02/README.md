@@ -318,3 +318,9 @@ Before considering Day 2 understood, you should be able to:
 - [ ] Complete the independent exercises and explain your decisions.
 
 **Completion rule:** Publishing this lesson does not complete Day 2. Practical work, exercise review, and demonstrated understanding are still required.
+
+---
+
+## Lesson navigation
+
+[← Day 1](../day-01/README.md) · [Day 3 →](../day-03/README.md)
