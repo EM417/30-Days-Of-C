@@ -742,3 +742,9 @@ Day 12 concludes Phase II: Data Organization and Logic.
 - [ ] Build and test the interactive inventory application.
 
 **Completion rule:** publishing this lesson is not completion. Day 12 is complete only after the learner implements the practical application, attempts the exercises, and demonstrates the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 11](../day-11/README.md) · [Day 13 →](../day-13/README.md)
