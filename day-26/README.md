@@ -322,3 +322,9 @@ The engineering goal is to select a data structure based on the operations the a
 ## Completion policy
 
 Publishing this lesson does not mark Day 26 as practically complete. Practical implementation and assessment remain pending until the required work is demonstrated.
+
+---
+
+## Lesson navigation
+
+[← Day 25](../day-25/README.md) · [Day 27 →](../day-27/README.md)
