@@ -29,7 +29,7 @@ int is_valid_quantity(int quantity);
 
 void display_stock_status(int quantity);
 
-void display_inventory_summary(int product_count, int total_quantity);
+void display_inventory_summary(int product_count, long long total_quantity);
 ```
 
 ## Acceptance checks
