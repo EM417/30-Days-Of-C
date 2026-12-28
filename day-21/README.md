@@ -247,3 +247,9 @@ You should be able to explain and demonstrate each item:
 - `project/README.md`: capstone integration requirements.
 
 **Completion status:** Publishing this material does not mark Day 21 as completed. Practical work and assessment remain pending until demonstrated.
+
+---
+
+## Lesson navigation
+
+[← Day 20](../day-20/README.md) · [Day 22 →](../day-22/README.md)
