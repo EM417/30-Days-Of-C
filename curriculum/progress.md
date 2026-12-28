@@ -1,0 +1,26 @@
+# Programme Progress
+
+This file is the source of truth for completion status. Publishing lesson material does not automatically mean the learner has completed the day.
+
+| Day | Material published | Practical work | Assessment | Status |
+|---|---|---|---|---|
+| 1 | Yes | Pending | Pending | In progress |
+| 2–30 | No | Not started | Not started | Not started |
+
+## Completion policy
+
+A day is marked complete only after the learner has:
+
+1. Studied and discussed the day's concepts.
+2. Completed the required practical implementation.
+3. Attempted and reviewed the independent exercises.
+4. Demonstrated the expected competencies.
+5. Reviewed and documented the work.
+
+## Milestones
+
+- **Day 6:** Basic program accepts, processes, and displays product information.
+- **Day 12:** Structured inventory application with reusable functions.
+- **Day 18:** Dynamic storage and alternative data structures.
+- **Day 24:** Modular application with persistent records.
+- **Day 30:** Tested and documented Inventory Management System.
