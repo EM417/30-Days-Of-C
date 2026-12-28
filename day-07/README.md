@@ -42,7 +42,7 @@ Let's begin with a simple example.
 
 void greet(void)
 {
-    printf("Welcome to the Inventory System!\\n");
+    printf("Welcome to the Inventory System!\n");
 }
 
 int main(void)
@@ -64,7 +64,7 @@ Examine the function:
 ```c
 void greet(void)
 {
-    printf("Welcome to the Inventory System!\\n");
+    printf("Welcome to the Inventory System!\n");
 }
 ```
 
@@ -104,7 +104,7 @@ A **parameter** is a variable declared in a function's parameter list. It allows
 
 void greet_user(char username[])
 {
-    printf("Welcome, %s!\\n", username);
+    printf("Welcome, %s!\n", username);
 }
 
 int main(void)
@@ -153,7 +153,7 @@ A function can receive multiple pieces of information.
 For example, imagine that we want to calculate the total value of a product's inventory.
 
 [
-\\text{Total Value} = \\text{Quantity} \\times \\text{Unit Price}
+\text{Total Value} = \text{Quantity} \times \text{Unit Price}
 ]
 
 ```c
@@ -170,7 +170,7 @@ int main(void)
 
     total = calculate_inventory_value(10, 250.50);
 
-    printf("Inventory value: %.2f\\n", total);
+    printf("Inventory value: %.2f\n", total);
 
     return 0;
 }
@@ -241,7 +241,7 @@ Consider these two functions:
 ```c
 void display_sum(int a, int b)
 {
-    printf("%d\\n", a + b);
+    printf("%d\n", a + b);
 }
 ```
 
@@ -279,7 +279,7 @@ int main(void)
 {
     int result = calculate_sum(10, 20);
 
-    printf("Result: %d\\n", result);
+    printf("Result: %d\n", result);
 
     return 0;
 }
@@ -315,7 +315,7 @@ We have seen `void` in two different positions.
 ```c
 void display_message(void)
 {
-    printf("Hello!\\n");
+    printf("Hello!\n");
 }
 ```
 
@@ -346,14 +346,14 @@ void display_message(void)
 {
     int number = 10;
 
-    printf("Number: %d\\n", number);
+    printf("Number: %d\n", number);
 }
 
 int main(void)
 {
     int value = 20;
 
-    printf("Value: %d\\n", value);
+    printf("Value: %d\n", value);
 
     display_message();
 
@@ -394,7 +394,7 @@ int main(void)
 
     increase_number(value);
 
-    printf("%d\\n", value);
+    printf("%d\n", value);
 
     return 0;
 }
@@ -443,50 +443,50 @@ int is_valid_quantity(int quantity);
 
 void display_stock_status(int quantity);
 
-void display_inventory_summary(int product_count, int total_quantity);
+void display_inventory_summary(int product_count, long long total_quantity);
 
 
 int main(void)
 {
     int product_count;
     int quantity;
-    int total_quantity = 0;
+    long long total_quantity = 0;
 
-    printf("=== INVENTORY MANAGEMENT SYSTEM ===\\n");
+    printf("=== INVENTORY MANAGEMENT SYSTEM ===\n");
 
     printf("Enter number of products: ");
 
     if (scanf("%d", &product_count) != 1)
     {
-        printf("Invalid input.\\n");
+        printf("Invalid input.\n");
         return 1;
     }
 
     if (!is_valid_product_count(product_count))
     {
-        printf("Product count must be between 1 and 100.\\n");
+        printf("Product count must be between 1 and 100.\n");
         return 1;
     }
 
     for (int product = 1; product <= product_count; product++)
     {
-        printf("\\nEnter quantity for product %d: ", product);
+        printf("\nEnter quantity for product %d: ", product);
 
         if (scanf("%d", &quantity) != 1)
         {
-            printf("Invalid input.\\n");
+            printf("Invalid input.\n");
             return 1;
         }
 
         if (!is_valid_quantity(quantity))
         {
-            printf("Invalid quantity. Enter a value between 0 and 1000000.\\n");
+            printf("Invalid quantity. Enter a value between 0 and 1000000.\n");
             return 1;
         }
 
         total_quantity += quantity;
 
-        printf("Product %d quantity: %d\\n", product, quantity);
+        printf("Product %d quantity: %d\n", product, quantity);
 
         display_stock_status(quantity);
     }
@@ -516,31 +516,31 @@ void display_stock_status(int quantity)
 {
     if (quantity == 0)
     {
-        printf("Status: Out of stock.\\n");
+        printf("Status: Out of stock.\n");
     }
     else if (quantity < 5)
     {
-        printf("Status: Critical stock.\\n");
+        printf("Status: Critical stock.\n");
     }
     else if (quantity <= 10)
     {
-        printf("Status: Low stock.\\n");
+        printf("Status: Low stock.\n");
     }
     else
     {
-        printf("Status: Stock available.\\n");
+        printf("Status: Stock available.\n");
     }
 }
 
 
 /* Displays the final inventory summary */
-void display_inventory_summary(int product_count, int total_quantity)
+void display_inventory_summary(int product_count, long long total_quantity)
 {
-    printf("\\n=== INVENTORY SUMMARY ===\\n");
+    printf("\n=== INVENTORY SUMMARY ===\n");
 
-    printf("Products registered: %d\\n", product_count);
+    printf("Products registered: %d\n", product_count);
 
-    printf("Total units in inventory: %d\\n", total_quantity);
+    printf("Total units in inventory: %lld\n", total_quantity);
 }
 ```
 
@@ -600,7 +600,7 @@ gcc -std=c17 -Wall -Wextra -Wpedantic inventory_functions.c -o inventory_functio
 ### Run in PowerShell
 
 ```powershell
-.\\inventory_functions.exe
+.\inventory_functions.exe
 ```
 
 ### Engineering observation
