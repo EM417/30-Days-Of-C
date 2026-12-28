@@ -106,3 +106,9 @@ Complete exercises/README.md and build the Hash-Based Inventory Registry describ
 Days 13–18 cover pointer arithmetic, dynamic allocation, memory ownership and safety, recursion, linked structures, and hash-based lookup. Publishing this lesson does not complete the milestone: implementation, exercises, and assessment remain necessary.
 
 **Next:** Day 19 — Header Files, Source Files, and the Preprocessor.
+
+---
+
+## Lesson navigation
+
+[← Day 17](../day-17/README.md) · [Day 19 →](../day-19/README.md)
