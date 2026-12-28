@@ -299,3 +299,9 @@ For each operation, test an empty list, a one-node list, and a list containing s
 ## Completion rule
 
 Publishing the lesson does not mark Day 17 complete. Completion requires implementing the practical project, attempting the exercises, reviewing the results, and demonstrating the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 16](../day-16/README.md) · [Day 18 →](../day-18/README.md)
