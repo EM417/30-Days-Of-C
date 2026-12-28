@@ -379,3 +379,9 @@ We begin with text records. Binary serialization is covered on Day 25.
     │   └── README.md
     └── project/
         └── README.md
+
+---
+
+## Lesson navigation
+
+[← Day 19](../day-19/README.md) · [Day 21 →](../day-21/README.md)
