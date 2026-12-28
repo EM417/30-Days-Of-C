@@ -29,7 +29,8 @@ This file is the source of truth for completion status. Publishing lesson materi
 | 23 | Yes | Pending | Pending | In progress |
 | 24 | Yes | Pending | Pending | In progress |
 | 25 | Yes | Pending | Pending | In progress |
-| 26–30 | No | Not started | Not started | Not started |
+| 26 | Yes | Pending | Pending | In progress |
+| 27–30 | No | Not started | Not started | Not started |
 
 ## Completion policy
 
