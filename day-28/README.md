@@ -239,3 +239,9 @@ gcc -std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow project/main.c proje
 - Completed independent exercises.
 - Inventory Utility Toolkit project implementation.
 - A short test report covering normal and invalid inputs.
+
+---
+
+## Lesson navigation
+
+[← Day 27](../day-27/README.md) · [Day 29 →](../day-29/README.md)
