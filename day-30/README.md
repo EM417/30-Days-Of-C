@@ -250,3 +250,9 @@ See:
 ## Final engineering principle
 
 The objective is not to assemble every example from the previous 29 days into one large file. It is to apply the concepts deliberately: define interfaces, separate responsibilities, manage ownership, validate input, test failure paths, and document decisions. Build the IMS incrementally and understand each module before integrating it.
+
+---
+
+## Lesson navigation
+
+[← Day 29](../day-29/README.md) · [Programme roadmap](../curriculum/30-day-roadmap.md)
