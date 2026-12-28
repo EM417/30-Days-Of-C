@@ -929,3 +929,9 @@ Understanding pointer arithmetic and pointer–array relationships makes these t
 ## Completion rule
 
 Publishing this lesson does not mean Day 13 is complete. Completion requires the learner to implement the practical application, attempt the independent exercises, and demonstrate the expected competencies.
+
+---
+
+## Lesson navigation
+
+[← Day 12](../day-12/README.md) · [Day 14 →](../day-14/README.md)
