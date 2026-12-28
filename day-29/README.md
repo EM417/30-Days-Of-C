@@ -335,3 +335,9 @@ The project specification is an integration-test design exercise. Its tests will
 - Inventory System Integration Test Suite.
 - A test plan and test report.
 - Evidence of sanitizer runs where supported.
+
+---
+
+## Lesson navigation
+
+[← Day 28](../day-28/README.md) · [Day 30 →](../day-30/README.md)
