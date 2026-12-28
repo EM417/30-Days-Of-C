@@ -121,7 +121,7 @@ Source code is the human-readable program written in a programming language.
 Example:
 
 ```c
-printf("Hello, World!\\n");
+printf("Hello, World!\n");
 ```
 
 A processor does not directly execute this C statement. It must first be translated into machine instructions.
@@ -204,7 +204,7 @@ Now examine our first complete C program:
 
 int main(void)
 {
-    printf("Hello, World!\\n");
+    printf("Hello, World!\n");
 
     return 0;
 }
@@ -238,7 +238,7 @@ This defines the main function, the entry point of a hosted C program.
 
 ```c
 {
-    printf("Hello, World!\\n");
+    printf("Hello, World!\n");
 }
 ```
 
@@ -247,10 +247,10 @@ Curly braces define a block of code. Here, they define the body of the `main()` 
 ## 4.4 The printf function
 
 ```c
-printf("Hello, World!\\n");
+printf("Hello, World!\n");
 ```
 
-`printf()` displays formatted output. The text inside quotation marks is a string literal. `\\n` represents a newline.
+`printf()` displays formatted output. The text inside quotation marks is a string literal. `\n` represents a newline.
 
 ## 4.5 The return statement
 
@@ -265,7 +265,7 @@ Conventionally, zero indicates successful execution. A nonzero value generally i
 ## 4.6 The semicolon
 
 ```c
-printf("Hello, World!\\n");
+printf("Hello, World!\n");
 return 0;
 ```
 
@@ -288,7 +288,7 @@ Example:
 
 int main(void)
 {
-    printf("Hello, World!\\n")
+    printf("Hello, World!\n")
 
     return 0;
 }
@@ -364,7 +364,7 @@ Create `examples/hello_world.c`:
 
 int main(void)
 {
-    printf("Hello, World!\\n");
+    printf("Hello, World!\n");
 
     return 0;
 }
@@ -387,7 +387,7 @@ This tells GCC:
 ## 6.5 Execute the program
 
 ```powershell
-.\\hello_world.exe
+.\hello_world.exe
 ```
 
 Expected output:
@@ -405,9 +405,9 @@ Modify the program:
 
 int main(void)
 {
-    printf("Welcome to C Programming!\\n");
-    printf("This is Day 1.\\n");
-    printf("We are building our first program.\\n");
+    printf("Welcome to C Programming!\n");
+    printf("This is Day 1.\n");
+    printf("We are building our first program.\n");
 
     return 0;
 }
@@ -449,7 +449,7 @@ Study this program:
 
 int main(void)
 {
-    printf("My first C program\\n");
+    printf("My first C program\n");
 
     return 0;
 }
